@@ -1,0 +1,62 @@
+# Licencia propietaria — PlantSimulator
+
+© 2026 Ing. Javier Gómez M. (`ingjaviergomezm`). **Todos los derechos reservados.**
+
+**PlantSimulator** (editor de diagramas de proceso PFD/P&ID y simulador de alineaciones operativas) es una obra original de Javier Gómez M., protegida por el derecho de autor como obra literaria (software) conforme a la Ley 23 de 1982 de Colombia, la Decisión Andina 351 de 1993 y los tratados internacionales aplicables.
+
+Es un **proyecto privado de uso público**: cualquier persona puede usar la herramienta publicada, pero la propiedad del proyecto es exclusiva de su autor. Que el contenido sea visible o accesible **no concede ninguna licencia** distinta de las que este documento otorga expresamente.
+
+## 1. Alcance
+
+Esta licencia cubre todo el material de PlantSimulator, en cualquier repositorio o sitio donde se publique: código fuente, documentación, manual de usuario, simbología y diseño gráfico, plantillas, estructura de datos, la demostración publicada en línea y el nombre "PlantSimulator".
+
+## 2. Qué SÍ está permitido (sin pedir permiso)
+
+- ✅ **Usar la demostración publicada** en línea para fines personales, educativos o de operación, sin costo.
+- ✅ **Leer** la documentación y el manual de usuario.
+- ✅ **Compartir el enlace** al repositorio o a la demostración.
+- ✅ **Citar o mencionar** el proyecto en presentaciones, trabajos académicos o publicaciones, **siempre con la atribución** que exige la sección 4.
+
+## 3. Qué NO está permitido sin autorización escrita del autor
+
+- ❌ **Copiar, reproducir o descargar** el código fuente o la documentación, total o parcialmente, para alojarlos o conservarlos en otro lugar.
+- ❌ **Redistribuir, publicar, sublicenciar o reempaquetar** el proyecto o partes de él.
+- ❌ **Modificar, traducir, adaptar** o crear obras derivadas, y **hacer ingeniería inversa** para producir un clon.
+- ❌ **Comercializar**: vender, alquilar, ofrecer como servicio (SaaS), incluir en productos o servicios pagos, o usarlo para prestar consultoría o capacitación remunerada.
+- ❌ **Usar el nombre "PlantSimulator"** o su identidad visual para identificar otros productos.
+- ❌ **Quitar o alterar** los avisos de autoría y de derechos de autor.
+- ❌ **Atribuirse la autoría** del proyecto o presentarlo como propio.
+
+La **autorización escrita** solo es válida si la firma el autor. Un correo, mensaje o comentario de terceros no la reemplaza.
+
+## 4. Atribución obligatoria
+
+Todo uso, mención o cita del proyecto, incluido el uso autorizado, debe reconocer la autoría de forma visible así:
+
+> PlantSimulator — desarrollado por Ing. Javier Gómez M. (github.com/ingjaviergomezm)
+
+El derecho moral de paternidad del autor es irrenunciable e inalienable, y se mantiene incluso si el autor autoriza un uso por escrito.
+
+## 5. Contenido de terceros
+
+- Las bibliotecas de terceros que use el proyecto, como SheetJS, conservan sus propias licencias. Esta licencia no las modifica.
+- Los nombres, datos e información de plantas, estaciones u organizaciones reales que aparezcan como caso de ejemplo pertenecen a sus respectivos titulares. Esta licencia no otorga derechos sobre ellos.
+
+## 6. Sin garantía
+
+El proyecto se entrega **"tal cual"**, sin garantías de ningún tipo. Es una herramienta de apoyo visual y de documentación: **no reemplaza** los procedimientos operativos aprobados, el criterio del personal calificado ni los sistemas de control de la planta. El autor no responde por daños derivados de su uso.
+
+## 7. Terminación
+
+Cualquier incumplimiento termina automáticamente el permiso de uso de la sección 2. El autor se reserva las acciones civiles y penales que correspondan.
+
+## 8. Licencias, personalización y acceso al código
+
+Para licencias comerciales, personalización para otra planta, colaboración técnica o acceso al código fuente, se debe contactar al autor:
+
+- GitHub: [github.com/ingjaviergomezm](https://github.com/ingjaviergomezm)
+- LinkedIn: [linkedin.com/in/jogomezm](https://linkedin.com/in/jogomezm)
+
+---
+
+*Este repositorio existe para presentar y poner a disposición la herramienta, no para distribuirla.*
