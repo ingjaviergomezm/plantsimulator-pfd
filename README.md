@@ -121,4 +121,8 @@ Las **válvulas** (manuales HV, motorizadas MOV, control PCV/FCV, alivio PSV, sh
 
 Proyecto privado, de uso abierto, no requiere crear cuenta de usuario ni retiene los datos de los usuarios. Este sitio publica únicamente la documentación / manual de usuario; **el código fuente no es público**. Para personalizar la herramienta, contactar al autor.
 
+## Licencia
+
+**Todos los derechos reservados.** Licencia propietaria: puedes usar la demostración y citar el proyecto con atribución al autor; está prohibido copiarlo, modificarlo o comercializarlo sin autorización escrita. Términos completos en **[LICENSE](https://github.com/ingjaviergomezm/plantsimulator-pfd/blob/main/LICENSE)**.
+
 © Ing. Javier Gómez — [github.com/ingjaviergomezm](https://github.com/ingjaviergomezm)
